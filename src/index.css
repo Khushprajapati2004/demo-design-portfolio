@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+
+body {
+  background-color: #0c0419;
+  color: white;
+}
+
+.container {
+  max-width: 1152px;
+}
+
+.font-jakarta {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-preahvihear {
+  font-family: 'Preahvihear', sans-serif;
+}
+
+.gradient-radial {
+  background: radial-gradient(circle, rgba(147,51,234,0.6) 0%, rgba(88,28,135,0.8) 50%, rgba(46,16,101,0.95) 100%);
+  filter: blur(80px); /* Creates the glow effect */
+}
+
+
+.gradient-radial-avatar {
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.8) 6%,  /* Bright purple center */
+    rgba(64, 0, 128, 0.5) 60%, /* Medium fade */
+    rgba(18, 0, 50, 0.2) 100%  /* Very soft outer edge */
+  );
+  filter: blur(40px); /* Makes it glow softly */
+  border-radius: 50%; /* Keep it circular */
+  width: 120%; /* Slightly larger than avatar for nice glow */
+  height: 120%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
